@@ -1,0 +1,28 @@
+{
+  "asset_type": "visual_example_video_reference",
+  "source_filename": "HASIL_ACUAN_Pesanan_Pos_Ronda_v4_ringan.mp4",
+  "status": "video_file_removed_after_conversion_to_metadata",
+  "ffprobe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "99.178000"
+    }
+  },
+  "visual_reference_policy": "Use the existing frame images, scene JSON and visual rules in this package as the actual visual evidence. This JSON preserves technical metadata only; it does not claim to encode every visual detail or replace the images."
+}

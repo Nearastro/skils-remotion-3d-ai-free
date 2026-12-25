@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "default_profile": "story_adaptive_toon",
+  "character_style_lock": "toon",
+  "profiles": {
+    "story_adaptive_toon": {
+      "toon_ramp_steps": 3,
+      "outline": "#3B2F2F",
+      "roughness_variation": true,
+      "preserve_character_identity": true
+    },
+    "warm_cinematic": {
+      "temperature": "warm",
+      "contrast": "medium",
+      "rim_light": "soft"
+    },
+    "bright_daylight": {
+      "temperature": "neutral_warm",
+      "contrast": "medium_high",
+      "rim_light": "subtle"
+    },
+    "soft_indoor": {
+      "temperature": "warm_neutral",
+      "contrast": "low_medium"
+    },
+    "rainy_night": {
+      "temperature": "cool_ambient_warm_practicals",
+      "wet_surface": true,
+      "reflections": "controlled"
+    },
+    "dark_thriller": {
+      "contrast": "high",
+      "key_light": "directional",
+      "fill": "low"
+    },
+    "horror_atmosphere": {
+      "contrast": "high",
+      "fog": "contextual",
+      "saturation": "reduced"
+    },
+    "moonlight": {
+      "temperature": "cool",
+      "rim_light": "cool_soft"
+    },
+    "sunset": {
+      "temperature": "warm_amber",
+      "backlight": "soft"
+    },
+    "neon_city": {
+      "accent_lights": "saturated",
+      "reflections": "controlled"
+    },
+    "foggy_environment": {
+      "fog": "depth_based",
+      "contrast": "distance_sensitive"
+    },
+    "dreamlike": {
+      "bloom": "subtle",
+      "contrast": "soft"
+    }
+  }
+}

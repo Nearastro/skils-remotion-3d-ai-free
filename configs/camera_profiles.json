@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "aspect_ratio": "9:16",
+  "profiles": {
+    "establishing": {
+      "fov": 35,
+      "movement": "slow_dolly_or_static"
+    },
+    "medium_dialogue": {
+      "fov": 32,
+      "movement": "subtle_push"
+    },
+    "closeup_emotion": {
+      "fov": 30,
+      "movement": "micro_push"
+    },
+    "action": {
+      "fov": 38,
+      "movement": "motivated_tracking"
+    },
+    "insert_detail": {
+      "fov": 28,
+      "movement": "controlled_static"
+    }
+  }
+}

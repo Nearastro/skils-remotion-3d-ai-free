@@ -1,0 +1,13 @@
+{
+  "package": "KACAURUS ZAV PACK V1.2.5 UPDATE",
+  "media_changes": [
+    "Original source video replaced by a compact visual-only H.264 version at the same path; extracted source frames retained.",
+    "Example MP4 removed and replaced by a JSON technical metadata summary; existing reference frames and scene documentation remain the visual evidence.",
+    "PNG references optimized in PNG format with original filenames and paths retained."
+  ],
+  "non_media_integrity": "Existing code, scripts, skill text, Markdown instructions, and existing JSON files were not edited.",
+  "png_optimized_count": 62,
+  "png_total_before_bytes": 21349926,
+  "png_total_after_bytes": 4767434,
+  "warning": "Compressed video and palette-optimized PNGs may have minor visual quality loss. The extracted reference frames remain the primary visual anchors."
+}

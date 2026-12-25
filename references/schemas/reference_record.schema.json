@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ZAV Reference Record",
+  "type": "object",
+  "required": [
+    "reference_id",
+    "source",
+    "timestamp_seconds",
+    "filename",
+    "category",
+    "image",
+    "properties"
+  ],
+  "properties": {
+    "reference_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_]+$"
+    },
+    "source": {
+      "type": "string"
+    },
+    "timestamp_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "filename": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "image": {
+      "type": "string"
+    },
+    "properties": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

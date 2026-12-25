@@ -1,0 +1,20 @@
+{
+  "_doc": "Benda padat per env, koordinat dunia (meter). box=[xmin,xmax,ymin,ymax,zmin,zmax]. sit_ok=true: boleh bersinggungan dengan karakter yang duduk. support=true: permukaan tempat benda kecil boleh diletakkan (top = y atas). Perbarui bila Anda menambah/memindah furnitur.",
+  "kitchen": [
+    {"name": "meja", "box": [-0.89, 0.89, 0.0, 0.76, -0.51, 0.51], "sit_ok": true, "support": true, "top": 0.755},
+    {"name": "kursi_raka", "box": [-0.65, -0.15, 0.0, 0.3, -1.03, -0.53], "sit_ok": true},
+    {"name": "kursi_sari", "box": [0.2, 0.7, 0.0, 0.3, 0.53, 1.03], "sit_ok": true},
+    {"name": "dinding_belakang", "box": [-3.2, 3.2, 0.0, 2.8, -2.75, -2.65]},
+    {"name": "konter", "box": [-3.2, 3.2, 0.0, 0.9, -2.7, -2.05]}
+  ],
+  "night": [
+    {"name": "dinding_pos", "box": [-1.85, 1.85, 0.14, 2.1, -1.05, -0.95]},
+    {"name": "tiang_kiri_belakang", "box": [-1.85, -1.75, 0.14, 2.3, -0.95, -0.85]},
+    {"name": "tiang_kanan_belakang", "box": [1.75, 1.85, 0.14, 2.3, -0.95, -0.85]},
+    {"name": "tiang_kiri_depan", "box": [-1.85, -1.75, 0.14, 2.3, 1.15, 1.25]},
+    {"name": "tiang_kanan_depan", "box": [1.75, 1.85, 0.14, 2.3, 1.15, 1.25]},
+    {"name": "bangku", "box": [-1.8, 0.4, 0.14, 0.51, -0.9, -0.4], "sit_ok": true, "support": true, "top": 0.505},
+    {"name": "meja_pos", "box": [0.8, 1.6, 0.14, 0.79, -0.83, -0.28], "sit_ok": true, "support": true, "top": 0.785},
+    {"name": "tembok_ruko", "box": [-20, 20, 0.0, 3.0, -3.4, -3.0]}
+  ]
+}

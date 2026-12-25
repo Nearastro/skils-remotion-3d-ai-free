@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "enabled": true,
+  "required": true,
+  "deterministic": true,
+  "fps_source": "composition_fps",
+  "systems": {
+    "collision": {
+      "enabled": true,
+      "require_solids_registry": true
+    },
+    "gravity": {
+      "enabled": true,
+      "default_mps2": 9.81
+    },
+    "momentum": {
+      "enabled": true,
+      "acceleration_deceleration": true
+    },
+    "rigid_body": {
+      "enabled": true,
+      "mode": "analytic_or_cached"
+    },
+    "secondary_motion": {
+      "enabled": true,
+      "mode": "deterministic_spring"
+    },
+    "environmental": {
+      "enabled": true,
+      "rain_wind_particles": "seeded_analytic"
+    },
+    "hand_object_contact": {
+      "enabled": true,
+      "require_contact_state": true
+    }
+  },
+  "validation": {
+    "run_collision_check": true,
+    "inspect_keyframes": true,
+    "report_unimplemented_interactions": true
+  }
+}

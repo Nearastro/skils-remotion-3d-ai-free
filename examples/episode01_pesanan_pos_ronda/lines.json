@@ -1,0 +1,1486 @@
+[
+ {
+  "id": "L01",
+  "speaker": "NARATOR",
+  "text": "Pelanggan yang batal tiga malam berturut-turut itu ternyata tetap bayar penuh, bahkan ngasih tip dua kali lipat.",
+  "start": 0.0,
+  "end": 5.33,
+  "words": [
+   {
+    "word": "Pelanggan",
+    "start": 0.0,
+    "end": 0.371
+   },
+   {
+    "word": "yang",
+    "start": 0.371,
+    "end": 0.495
+   },
+   {
+    "word": "batal",
+    "start": 0.495,
+    "end": 0.743
+   },
+   {
+    "word": "tiga",
+    "start": 0.743,
+    "end": 0.99
+   },
+   {
+    "word": "malam",
+    "start": 0.99,
+    "end": 1.238
+   },
+   {
+    "word": "berturut-turut",
+    "start": 1.238,
+    "end": 1.857
+   },
+   {
+    "word": "itu",
+    "start": 1.857,
+    "end": 2.104
+   },
+   {
+    "word": "ternyata",
+    "start": 2.104,
+    "end": 2.716
+   },
+   {
+    "word": "tetap",
+    "start": 2.716,
+    "end": 2.963
+   },
+   {
+    "word": "bayar",
+    "start": 2.963,
+    "end": 3.211
+   },
+   {
+    "word": "penuh",
+    "start": 3.211,
+    "end": 3.458
+   },
+   {
+    "word": "bahkan",
+    "start": 3.458,
+    "end": 4.216
+   },
+   {
+    "word": "ngasih",
+    "start": 4.216,
+    "end": 4.464
+   },
+   {
+    "word": "tip",
+    "start": 4.464,
+    "end": 4.587
+   },
+   {
+    "word": "dua",
+    "start": 4.587,
+    "end": 4.835
+   },
+   {
+    "word": "kali",
+    "start": 4.835,
+    "end": 5.082
+   },
+   {
+    "word": "lipat",
+    "start": 5.082,
+    "end": 5.33
+   }
+  ]
+ },
+ {
+  "id": "L02",
+  "speaker": "NARATOR",
+  "text": "Anehnya, tiap gue sampai di pos ronda ujung gang, tempatnya selalu kosong.",
+  "start": 6.02,
+  "end": 10.36,
+  "words": [
+   {
+    "word": "Anehnya",
+    "start": 6.02,
+    "end": 6.45
+   },
+   {
+    "word": "tiap",
+    "start": 6.45,
+    "end": 6.736
+   },
+   {
+    "word": "gue",
+    "start": 6.736,
+    "end": 7.452
+   },
+   {
+    "word": "sampai",
+    "start": 7.452,
+    "end": 7.882
+   },
+   {
+    "word": "di",
+    "start": 7.882,
+    "end": 8.025
+   },
+   {
+    "word": "pos",
+    "start": 8.025,
+    "end": 8.168
+   },
+   {
+    "word": "ronda",
+    "start": 8.168,
+    "end": 8.455
+   },
+   {
+    "word": "ujung",
+    "start": 8.455,
+    "end": 8.741
+   },
+   {
+    "word": "gang",
+    "start": 8.741,
+    "end": 9.214
+   },
+   {
+    "word": "tempatnya",
+    "start": 9.214,
+    "end": 9.644
+   },
+   {
+    "word": "selalu",
+    "start": 9.644,
+    "end": 10.074
+   },
+   {
+    "word": "kosong",
+    "start": 10.074,
+    "end": 10.36
+   }
+  ]
+ },
+ {
+  "id": "L03",
+  "speaker": "NARATOR",
+  "text": "Cuma ada segelas kopi hitam yang masih mengepul di meja.",
+  "start": 10.79,
+  "end": 13.34,
+  "words": [
+   {
+    "word": "Cuma",
+    "start": 10.79,
+    "end": 11.045
+   },
+   {
+    "word": "ada",
+    "start": 11.045,
+    "end": 11.3
+   },
+   {
+    "word": "segelas",
+    "start": 11.3,
+    "end": 11.683
+   },
+   {
+    "word": "kopi",
+    "start": 11.683,
+    "end": 11.938
+   },
+   {
+    "word": "hitam",
+    "start": 11.938,
+    "end": 12.193
+   },
+   {
+    "word": "yang",
+    "start": 12.193,
+    "end": 12.32
+   },
+   {
+    "word": "masih",
+    "start": 12.32,
+    "end": 12.575
+   },
+   {
+    "word": "mengepul",
+    "start": 12.575,
+    "end": 12.957
+   },
+   {
+    "word": "di",
+    "start": 12.957,
+    "end": 13.085
+   },
+   {
+    "word": "meja",
+    "start": 13.085,
+    "end": 13.34
+   }
+  ]
+ },
+ {
+  "id": "L04",
+  "speaker": "KAK SARI",
+  "text": "Mungkin satpam komplek sebelah, Ka. Lagi keliling jaga malam, makanya gak sempat nunggu.",
+  "start": 14.22,
+  "end": 19.43,
+  "words": [
+   {
+    "word": "Mungkin",
+    "start": 14.22,
+    "end": 14.573
+   },
+   {
+    "word": "satpam",
+    "start": 14.573,
+    "end": 14.927
+   },
+   {
+    "word": "komplek",
+    "start": 14.927,
+    "end": 15.28
+   },
+   {
+    "word": "sebelah",
+    "start": 15.28,
+    "end": 15.81
+   },
+   {
+    "word": "Ka",
+    "start": 15.81,
+    "end": 15.987
+   },
+   {
+    "word": "Lagi",
+    "start": 15.987,
+    "end": 16.78
+   },
+   {
+    "word": "keliling",
+    "start": 16.78,
+    "end": 17.31
+   },
+   {
+    "word": "jaga",
+    "start": 17.31,
+    "end": 17.663
+   },
+   {
+    "word": "malam",
+    "start": 17.663,
+    "end": 18.017
+   },
+   {
+    "word": "makanya",
+    "start": 18.017,
+    "end": 18.547
+   },
+   {
+    "word": "gak",
+    "start": 18.547,
+    "end": 18.723
+   },
+   {
+    "word": "sempat",
+    "start": 18.723,
+    "end": 19.077
+   },
+   {
+    "word": "nunggu",
+    "start": 19.077,
+    "end": 19.43
+   }
+  ]
+ },
+ {
+  "id": "L05",
+  "speaker": "RAKA",
+  "text": "Satpam mana yang tiap malam pesan martabak telor spesial, tapi gak pernah ketemu orangnya, Kak?",
+  "start": 20.04,
+  "end": 25.19,
+  "words": [
+   {
+    "word": "Satpam",
+    "start": 20.04,
+    "end": 20.35
+   },
+   {
+    "word": "mana",
+    "start": 20.35,
+    "end": 20.661
+   },
+   {
+    "word": "yang",
+    "start": 20.661,
+    "end": 20.816
+   },
+   {
+    "word": "tiap",
+    "start": 20.816,
+    "end": 21.126
+   },
+   {
+    "word": "malam",
+    "start": 21.126,
+    "end": 21.436
+   },
+   {
+    "word": "pesan",
+    "start": 21.436,
+    "end": 21.747
+   },
+   {
+    "word": "martabak",
+    "start": 21.747,
+    "end": 22.212
+   },
+   {
+    "word": "telor",
+    "start": 22.212,
+    "end": 22.523
+   },
+   {
+    "word": "spesial",
+    "start": 22.523,
+    "end": 22.988
+   },
+   {
+    "word": "tapi",
+    "start": 22.988,
+    "end": 23.298
+   },
+   {
+    "word": "gak",
+    "start": 23.298,
+    "end": 23.454
+   },
+   {
+    "word": "pernah",
+    "start": 23.454,
+    "end": 24.104
+   },
+   {
+    "word": "ketemu",
+    "start": 24.104,
+    "end": 24.569
+   },
+   {
+    "word": "orangnya",
+    "start": 24.569,
+    "end": 25.035
+   },
+   {
+    "word": "Kak",
+    "start": 25.035,
+    "end": 25.19
+   }
+  ]
+ },
+ {
+  "id": "L06",
+  "speaker": "KAK SARI",
+  "text": "Udah, gak usah mikir macem-macem. Tuh pesanannya udah mateng, anterin sana sebelum hujan makin deras.",
+  "start": 25.97,
+  "end": 31.24,
+  "words": [
+   {
+    "word": "Udah",
+    "start": 25.97,
+    "end": 26.245
+   },
+   {
+    "word": "gak",
+    "start": 26.245,
+    "end": 26.382
+   },
+   {
+    "word": "usah",
+    "start": 26.382,
+    "end": 26.657
+   },
+   {
+    "word": "mikir",
+    "start": 26.657,
+    "end": 26.931
+   },
+   {
+    "word": "macem-macem",
+    "start": 26.931,
+    "end": 27.481
+   },
+   {
+    "word": "Tuh",
+    "start": 27.481,
+    "end": 27.618
+   },
+   {
+    "word": "pesanannya",
+    "start": 27.618,
+    "end": 28.508
+   },
+   {
+    "word": "udah",
+    "start": 28.508,
+    "end": 28.782
+   },
+   {
+    "word": "mateng",
+    "start": 28.782,
+    "end": 29.057
+   },
+   {
+    "word": "anterin",
+    "start": 29.057,
+    "end": 29.729
+   },
+   {
+    "word": "sana",
+    "start": 29.729,
+    "end": 30.004
+   },
+   {
+    "word": "sebelum",
+    "start": 30.004,
+    "end": 30.416
+   },
+   {
+    "word": "hujan",
+    "start": 30.416,
+    "end": 30.691
+   },
+   {
+    "word": "makin",
+    "start": 30.691,
+    "end": 30.965
+   },
+   {
+    "word": "deras",
+    "start": 30.965,
+    "end": 31.24
+   }
+  ]
+ },
+ {
+  "id": "L07",
+  "speaker": "NARATOR",
+  "text": "Malam keempat, martabaknya gue bungkus plastik dobel biar gak kena air.",
+  "start": 31.76,
+  "end": 35.33,
+  "words": [
+   {
+    "word": "Malam",
+    "start": 31.76,
+    "end": 32.017
+   },
+   {
+    "word": "keempat",
+    "start": 32.017,
+    "end": 32.404
+   },
+   {
+    "word": "martabaknya",
+    "start": 32.404,
+    "end": 33.399
+   },
+   {
+    "word": "gue",
+    "start": 33.399,
+    "end": 33.656
+   },
+   {
+    "word": "bungkus",
+    "start": 33.656,
+    "end": 33.914
+   },
+   {
+    "word": "plastik",
+    "start": 33.914,
+    "end": 34.171
+   },
+   {
+    "word": "dobel",
+    "start": 34.171,
+    "end": 34.429
+   },
+   {
+    "word": "biar",
+    "start": 34.429,
+    "end": 34.686
+   },
+   {
+    "word": "gak",
+    "start": 34.686,
+    "end": 34.815
+   },
+   {
+    "word": "kena",
+    "start": 34.815,
+    "end": 35.072
+   },
+   {
+    "word": "air",
+    "start": 35.072,
+    "end": 35.33
+   }
+  ]
+ },
+ {
+  "id": "L08",
+  "speaker": "NARATOR",
+  "text": "Gue langsung tancap gas pakai jas hujan ponco.",
+  "start": 35.93,
+  "end": 38.64,
+  "words": [
+   {
+    "word": "Gue",
+    "start": 35.93,
+    "end": 36.291
+   },
+   {
+    "word": "langsung",
+    "start": 36.291,
+    "end": 36.653
+   },
+   {
+    "word": "tancap",
+    "start": 36.653,
+    "end": 37.014
+   },
+   {
+    "word": "gas",
+    "start": 37.014,
+    "end": 37.195
+   },
+   {
+    "word": "pakai",
+    "start": 37.195,
+    "end": 37.737
+   },
+   {
+    "word": "jas",
+    "start": 37.737,
+    "end": 37.917
+   },
+   {
+    "word": "hujan",
+    "start": 37.917,
+    "end": 38.279
+   },
+   {
+    "word": "ponco",
+    "start": 38.279,
+    "end": 38.64
+   }
+  ]
+ },
+ {
+  "id": "L09",
+  "speaker": "NARATOR",
+  "text": "Tapi pas sampai di pos ronda, lagi-lagi kosong.",
+  "start": 39.58,
+  "end": 42.33,
+  "words": [
+   {
+    "word": "Tapi",
+    "start": 39.58,
+    "end": 39.845
+   },
+   {
+    "word": "pas",
+    "start": 39.845,
+    "end": 40.248
+   },
+   {
+    "word": "sampai",
+    "start": 40.248,
+    "end": 40.645
+   },
+   {
+    "word": "di",
+    "start": 40.645,
+    "end": 40.778
+   },
+   {
+    "word": "pos",
+    "start": 40.778,
+    "end": 40.91
+   },
+   {
+    "word": "ronda",
+    "start": 40.91,
+    "end": 41.175
+   },
+   {
+    "word": "lagi-lagi",
+    "start": 41.175,
+    "end": 42.065
+   },
+   {
+    "word": "kosong",
+    "start": 42.065,
+    "end": 42.33
+   }
+  ]
+ },
+ {
+  "id": "L10",
+  "speaker": "NARATOR",
+  "text": "Baru aja gue mau balik kanan, HP gue bunyi. Kak Sari nelpon.",
+  "start": 42.98,
+  "end": 46.33,
+  "words": [
+   {
+    "word": "Baru",
+    "start": 42.98,
+    "end": 43.235
+   },
+   {
+    "word": "aja",
+    "start": 43.235,
+    "end": 43.491
+   },
+   {
+    "word": "gue",
+    "start": 43.491,
+    "end": 43.746
+   },
+   {
+    "word": "mau",
+    "start": 43.746,
+    "end": 44.002
+   },
+   {
+    "word": "balik",
+    "start": 44.002,
+    "end": 44.257
+   },
+   {
+    "word": "kanan",
+    "start": 44.257,
+    "end": 44.513
+   },
+   {
+    "word": "HP",
+    "start": 44.513,
+    "end": 44.64
+   },
+   {
+    "word": "gue",
+    "start": 44.64,
+    "end": 44.896
+   },
+   {
+    "word": "bunyi",
+    "start": 44.896,
+    "end": 45.151
+   },
+   {
+    "word": "Kak",
+    "start": 45.151,
+    "end": 45.819
+   },
+   {
+    "word": "Sari",
+    "start": 45.819,
+    "end": 46.075
+   },
+   {
+    "word": "nelpon",
+    "start": 46.075,
+    "end": 46.33
+   }
+  ]
+ },
+ {
+  "id": "L11",
+  "speaker": "KAK SARI",
+  "text": "Ka, tunggu sebentar ya. Barusan dia nge-chat, katanya lagi nutup gerbang komplek, lima menit lagi nyampe.",
+  "start": 46.76,
+  "end": 51.83,
+  "words": [
+   {
+    "word": "Ka",
+    "start": 46.76,
+    "end": 46.906
+   },
+   {
+    "word": "tunggu",
+    "start": 46.906,
+    "end": 47.197
+   },
+   {
+    "word": "sebentar",
+    "start": 47.197,
+    "end": 47.635
+   },
+   {
+    "word": "ya",
+    "start": 47.635,
+    "end": 47.78
+   },
+   {
+    "word": "Barusan",
+    "start": 47.78,
+    "end": 48.218
+   },
+   {
+    "word": "dia",
+    "start": 48.218,
+    "end": 48.509
+   },
+   {
+    "word": "nge-chat",
+    "start": 48.509,
+    "end": 48.801
+   },
+   {
+    "word": "katanya",
+    "start": 48.801,
+    "end": 49.238
+   },
+   {
+    "word": "lagi",
+    "start": 49.238,
+    "end": 49.529
+   },
+   {
+    "word": "nutup",
+    "start": 49.529,
+    "end": 49.821
+   },
+   {
+    "word": "gerbang",
+    "start": 49.821,
+    "end": 50.112
+   },
+   {
+    "word": "komplek",
+    "start": 50.112,
+    "end": 50.404
+   },
+   {
+    "word": "lima",
+    "start": 50.404,
+    "end": 50.695
+   },
+   {
+    "word": "menit",
+    "start": 50.695,
+    "end": 51.247
+   },
+   {
+    "word": "lagi",
+    "start": 51.247,
+    "end": 51.538
+   },
+   {
+    "word": "nyampe",
+    "start": 51.538,
+    "end": 51.83
+   }
+  ]
+ },
+ {
+  "id": "L12",
+  "speaker": "NARATOR",
+  "text": "Untuk pertama kalinya dia gak langsung batalin pesanan.",
+  "start": 52.39,
+  "end": 54.88,
+  "words": [
+   {
+    "word": "Untuk",
+    "start": 52.39,
+    "end": 52.652
+   },
+   {
+    "word": "pertama",
+    "start": 52.652,
+    "end": 53.045
+   },
+   {
+    "word": "kalinya",
+    "start": 53.045,
+    "end": 53.438
+   },
+   {
+    "word": "dia",
+    "start": 53.438,
+    "end": 53.701
+   },
+   {
+    "word": "gak",
+    "start": 53.701,
+    "end": 53.832
+   },
+   {
+    "word": "langsung",
+    "start": 53.832,
+    "end": 54.094
+   },
+   {
+    "word": "batalin",
+    "start": 54.094,
+    "end": 54.487
+   },
+   {
+    "word": "pesanan",
+    "start": 54.487,
+    "end": 54.88
+   }
+  ]
+ },
+ {
+  "id": "L13",
+  "speaker": "NARATOR",
+  "text": "Jadi gue tunggu di bangku pos ronda sambil neduh.",
+  "start": 55.4,
+  "end": 57.55,
+  "words": [
+   {
+    "word": "Jadi",
+    "start": 55.4,
+    "end": 55.669
+   },
+   {
+    "word": "gue",
+    "start": 55.669,
+    "end": 55.938
+   },
+   {
+    "word": "tunggu",
+    "start": 55.938,
+    "end": 56.206
+   },
+   {
+    "word": "di",
+    "start": 56.206,
+    "end": 56.341
+   },
+   {
+    "word": "bangku",
+    "start": 56.341,
+    "end": 56.609
+   },
+   {
+    "word": "pos",
+    "start": 56.609,
+    "end": 56.744
+   },
+   {
+    "word": "ronda",
+    "start": 56.744,
+    "end": 57.013
+   },
+   {
+    "word": "sambil",
+    "start": 57.013,
+    "end": 57.281
+   },
+   {
+    "word": "neduh",
+    "start": 57.281,
+    "end": 57.55
+   }
+  ]
+ },
+ {
+  "id": "L14",
+  "speaker": "NARATOR",
+  "text": "Tapi jam sepuluh kurang seperempat, ada pesan masuk dari Mamah.",
+  "start": 58.27,
+  "end": 60.98,
+  "words": [
+   {
+    "word": "Tapi",
+    "start": 58.27,
+    "end": 58.476
+   },
+   {
+    "word": "jam",
+    "start": 58.476,
+    "end": 58.58
+   },
+   {
+    "word": "sepuluh",
+    "start": 58.58,
+    "end": 58.889
+   },
+   {
+    "word": "kurang",
+    "start": 58.889,
+    "end": 59.095
+   },
+   {
+    "word": "seperempat",
+    "start": 59.095,
+    "end": 59.948
+   },
+   {
+    "word": "ada",
+    "start": 59.948,
+    "end": 60.155
+   },
+   {
+    "word": "pesan",
+    "start": 60.155,
+    "end": 60.361
+   },
+   {
+    "word": "masuk",
+    "start": 60.361,
+    "end": 60.567
+   },
+   {
+    "word": "dari",
+    "start": 60.567,
+    "end": 60.774
+   },
+   {
+    "word": "Mamah",
+    "start": 60.774,
+    "end": 60.98
+   }
+  ]
+ },
+ {
+  "id": "L15",
+  "speaker": "NARATOR",
+  "text": "Katanya pintu depan dikunci jam sepuluh tepat, gak bisa ditawar.",
+  "start": 61.53,
+  "end": 64.41,
+  "words": [
+   {
+    "word": "Katanya",
+    "start": 61.53,
+    "end": 61.893
+   },
+   {
+    "word": "pintu",
+    "start": 61.893,
+    "end": 62.135
+   },
+   {
+    "word": "depan",
+    "start": 62.135,
+    "end": 62.376
+   },
+   {
+    "word": "dikunci",
+    "start": 62.376,
+    "end": 62.739
+   },
+   {
+    "word": "jam",
+    "start": 62.739,
+    "end": 62.86
+   },
+   {
+    "word": "sepuluh",
+    "start": 62.86,
+    "end": 63.223
+   },
+   {
+    "word": "tepat",
+    "start": 63.223,
+    "end": 63.465
+   },
+   {
+    "word": "gak",
+    "start": 63.465,
+    "end": 63.805
+   },
+   {
+    "word": "bisa",
+    "start": 63.805,
+    "end": 64.047
+   },
+   {
+    "word": "ditawar",
+    "start": 64.047,
+    "end": 64.41
+   }
+  ]
+ },
+ {
+  "id": "L16",
+  "speaker": "RAKA",
+  "text": "Kak, gue harus pulang sekarang nih, nanti gak bisa masuk rumah. Martabaknya gue taruh aja di meja pos ronda ya?",
+  "start": 65.39,
+  "end": 70.72,
+  "words": [
+   {
+    "word": "Kak",
+    "start": 65.39,
+    "end": 65.494
+   },
+   {
+    "word": "gue",
+    "start": 65.494,
+    "end": 66.293
+   },
+   {
+    "word": "harus",
+    "start": 66.293,
+    "end": 66.502
+   },
+   {
+    "word": "pulang",
+    "start": 66.502,
+    "end": 66.71
+   },
+   {
+    "word": "sekarang",
+    "start": 66.71,
+    "end": 67.023
+   },
+   {
+    "word": "nih",
+    "start": 67.023,
+    "end": 67.128
+   },
+   {
+    "word": "nanti",
+    "start": 67.128,
+    "end": 67.776
+   },
+   {
+    "word": "gak",
+    "start": 67.776,
+    "end": 67.881
+   },
+   {
+    "word": "bisa",
+    "start": 67.881,
+    "end": 68.089
+   },
+   {
+    "word": "masuk",
+    "start": 68.089,
+    "end": 68.298
+   },
+   {
+    "word": "rumah",
+    "start": 68.298,
+    "end": 68.506
+   },
+   {
+    "word": "Martabaknya",
+    "start": 68.506,
+    "end": 69.364
+   },
+   {
+    "word": "gue",
+    "start": 69.364,
+    "end": 69.572
+   },
+   {
+    "word": "taruh",
+    "start": 69.572,
+    "end": 69.781
+   },
+   {
+    "word": "aja",
+    "start": 69.781,
+    "end": 69.99
+   },
+   {
+    "word": "di",
+    "start": 69.99,
+    "end": 70.094
+   },
+   {
+    "word": "meja",
+    "start": 70.094,
+    "end": 70.303
+   },
+   {
+    "word": "pos",
+    "start": 70.303,
+    "end": 70.407
+   },
+   {
+    "word": "ronda",
+    "start": 70.407,
+    "end": 70.616
+   },
+   {
+    "word": "ya",
+    "start": 70.616,
+    "end": 70.72
+   }
+  ]
+ },
+ {
+  "id": "L17",
+  "speaker": "KAK SARI",
+  "text": "Ya udah taruh aja di situ, Ka. Jangan lupa difoto dulu buat bukti ke dia.",
+  "start": 71.31,
+  "end": 74.91,
+  "words": [
+   {
+    "word": "Ya",
+    "start": 71.31,
+    "end": 71.429
+   },
+   {
+    "word": "udah",
+    "start": 71.429,
+    "end": 71.668
+   },
+   {
+    "word": "taruh",
+    "start": 71.668,
+    "end": 71.906
+   },
+   {
+    "word": "aja",
+    "start": 71.906,
+    "end": 72.145
+   },
+   {
+    "word": "di",
+    "start": 72.145,
+    "end": 72.264
+   },
+   {
+    "word": "situ",
+    "start": 72.264,
+    "end": 72.503
+   },
+   {
+    "word": "Ka",
+    "start": 72.503,
+    "end": 72.622
+   },
+   {
+    "word": "Jangan",
+    "start": 72.622,
+    "end": 73.24
+   },
+   {
+    "word": "lupa",
+    "start": 73.24,
+    "end": 73.479
+   },
+   {
+    "word": "difoto",
+    "start": 73.479,
+    "end": 73.837
+   },
+   {
+    "word": "dulu",
+    "start": 73.837,
+    "end": 74.075
+   },
+   {
+    "word": "buat",
+    "start": 74.075,
+    "end": 74.314
+   },
+   {
+    "word": "bukti",
+    "start": 74.314,
+    "end": 74.552
+   },
+   {
+    "word": "ke",
+    "start": 74.552,
+    "end": 74.671
+   },
+   {
+    "word": "dia",
+    "start": 74.671,
+    "end": 74.91
+   }
+  ]
+ },
+ {
+  "id": "L18",
+  "speaker": "NARATOR",
+  "text": "Karena hujan masih deras, payung lipat cadangan gue ikut gue tinggal di bangku.",
+  "start": 75.43,
+  "end": 78.82,
+  "words": [
+   {
+    "word": "Karena",
+    "start": 75.43,
+    "end": 75.774
+   },
+   {
+    "word": "hujan",
+    "start": 75.774,
+    "end": 76.004
+   },
+   {
+    "word": "masih",
+    "start": 76.004,
+    "end": 76.234
+   },
+   {
+    "word": "deras",
+    "start": 76.234,
+    "end": 76.463
+   },
+   {
+    "word": "payung",
+    "start": 76.463,
+    "end": 76.983
+   },
+   {
+    "word": "lipat",
+    "start": 76.983,
+    "end": 77.213
+   },
+   {
+    "word": "cadangan",
+    "start": 77.213,
+    "end": 77.557
+   },
+   {
+    "word": "gue",
+    "start": 77.557,
+    "end": 77.787
+   },
+   {
+    "word": "ikut",
+    "start": 77.787,
+    "end": 78.016
+   },
+   {
+    "word": "gue",
+    "start": 78.016,
+    "end": 78.246
+   },
+   {
+    "word": "tinggal",
+    "start": 78.246,
+    "end": 78.476
+   },
+   {
+    "word": "di",
+    "start": 78.476,
+    "end": 78.59
+   },
+   {
+    "word": "bangku",
+    "start": 78.59,
+    "end": 78.82
+   }
+  ]
+ },
+ {
+  "id": "L19",
+  "speaker": "NARATOR",
+  "text": "Baru aja gue nyalain motor, HP gue getar lagi. Ada chat masuk dari pelanggan itu.",
+  "start": 79.59,
+  "end": 84.01,
+  "words": [
+   {
+    "word": "Baru",
+    "start": 79.59,
+    "end": 79.84
+   },
+   {
+    "word": "aja",
+    "start": 79.84,
+    "end": 80.09
+   },
+   {
+    "word": "gue",
+    "start": 80.09,
+    "end": 80.34
+   },
+   {
+    "word": "nyalain",
+    "start": 80.34,
+    "end": 80.715
+   },
+   {
+    "word": "motor",
+    "start": 80.715,
+    "end": 80.965
+   },
+   {
+    "word": "HP",
+    "start": 80.965,
+    "end": 81.09
+   },
+   {
+    "word": "gue",
+    "start": 81.09,
+    "end": 81.34
+   },
+   {
+    "word": "getar",
+    "start": 81.34,
+    "end": 81.59
+   },
+   {
+    "word": "lagi",
+    "start": 81.59,
+    "end": 82.51
+   },
+   {
+    "word": "Ada",
+    "start": 82.51,
+    "end": 82.76
+   },
+   {
+    "word": "chat",
+    "start": 82.76,
+    "end": 82.885
+   },
+   {
+    "word": "masuk",
+    "start": 82.885,
+    "end": 83.135
+   },
+   {
+    "word": "dari",
+    "start": 83.135,
+    "end": 83.385
+   },
+   {
+    "word": "pelanggan",
+    "start": 83.385,
+    "end": 83.76
+   },
+   {
+    "word": "itu",
+    "start": 83.76,
+    "end": 84.01
+   }
+  ]
+ },
+ {
+  "id": "L20",
+  "speaker": "NARATOR",
+  "text": "Dia bilang terima kasih, dan besok siang dia bakal datang sendiri ke warung buat balikin payung.",
+  "start": 84.71,
+  "end": 88.54,
+  "words": [
+   {
+    "word": "Dia",
+    "start": 84.71,
+    "end": 84.922
+   },
+   {
+    "word": "bilang",
+    "start": 84.922,
+    "end": 85.134
+   },
+   {
+    "word": "terima",
+    "start": 85.134,
+    "end": 85.452
+   },
+   {
+    "word": "kasih",
+    "start": 85.452,
+    "end": 85.665
+   },
+   {
+    "word": "dan",
+    "start": 85.665,
+    "end": 86.101
+   },
+   {
+    "word": "besok",
+    "start": 86.101,
+    "end": 86.313
+   },
+   {
+    "word": "siang",
+    "start": 86.313,
+    "end": 86.525
+   },
+   {
+    "word": "dia",
+    "start": 86.525,
+    "end": 86.737
+   },
+   {
+    "word": "bakal",
+    "start": 86.737,
+    "end": 86.949
+   },
+   {
+    "word": "datang",
+    "start": 86.949,
+    "end": 87.161
+   },
+   {
+    "word": "sendiri",
+    "start": 87.161,
+    "end": 87.479
+   },
+   {
+    "word": "ke",
+    "start": 87.479,
+    "end": 87.585
+   },
+   {
+    "word": "warung",
+    "start": 87.585,
+    "end": 87.798
+   },
+   {
+    "word": "buat",
+    "start": 87.798,
+    "end": 88.01
+   },
+   {
+    "word": "balikin",
+    "start": 88.01,
+    "end": 88.328
+   },
+   {
+    "word": "payung",
+    "start": 88.328,
+    "end": 88.54
+   }
+  ]
+ },
+ {
+  "id": "L21",
+  "speaker": "NARATOR",
+  "text": "Akhirnya besok gue bakal lihat mukanya.",
+  "start": 89.22,
+  "end": 91.78,
+  "words": [
+   {
+    "word": "Akhirnya",
+    "start": 89.22,
+    "end": 89.584
+   },
+   {
+    "word": "besok",
+    "start": 89.584,
+    "end": 90.687
+   },
+   {
+    "word": "gue",
+    "start": 90.687,
+    "end": 90.93
+   },
+   {
+    "word": "bakal",
+    "start": 90.93,
+    "end": 91.173
+   },
+   {
+    "word": "lihat",
+    "start": 91.173,
+    "end": 91.416
+   },
+   {
+    "word": "mukanya",
+    "start": 91.416,
+    "end": 91.78
+   }
+  ]
+ }
+]

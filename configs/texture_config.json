@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "enabled": true,
+  "required": true,
+  "quality_tier": "stylized_controlled",
+  "pipeline": [
+    "base_color",
+    "roughness_variation",
+    "procedural_micro_detail",
+    "optional_normal_or_bump",
+    "optional_weathering"
+  ],
+  "global_limits": {
+    "micro_detail_strength": 0.22,
+    "avoid_photo_realism": true,
+    "preserve_toon_readability": true
+  },
+  "material_profiles": {
+    "wood": {
+      "grain": true,
+      "edge_wear": 0.25,
+      "stains": 0.15
+    },
+    "concrete": {
+      "porosity": 0.28,
+      "stains": 0.2,
+      "cracks": 0.12
+    },
+    "metal": {
+      "scratches": 0.2,
+      "rust_by_story_context": true
+    },
+    "fabric": {
+      "weave": 0.18,
+      "fold_response": true
+    },
+    "glass": {
+      "reflection": true,
+      "smudges": 0.12
+    },
+    "asphalt": {
+      "aggregate": 0.25,
+      "cracks": 0.15
+    },
+    "skin": {
+      "micro_detail": 0.06,
+      "stylized_only": true
+    },
+    "hair": {
+      "strand_detail": 0.08,
+      "preserve_silhouette": true
+    }
+  },
+  "determinism": {
+    "seed_required": true,
+    "no_unseeded_randomness": true
+  }
+}

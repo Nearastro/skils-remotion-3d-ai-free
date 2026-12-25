@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "physics config.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "enabled",
+    "required",
+    "deterministic",
+    "systems",
+    "validation"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

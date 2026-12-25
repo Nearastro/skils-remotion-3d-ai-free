@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "identity_source": "references/reference_catalog.json",
+  "identity_lock": true,
+  "style": "stylized_3d_toon",
+  "base_character": {
+    "head_body_ratio": "derive_from_reference_frames",
+    "hair_silhouette": "derive_from_reference_frames",
+    "face_geometry": "derive_from_reference_frames",
+    "body_proportions": "derive_from_reference_frames",
+    "outline_color": "#3B2F2F"
+  },
+  "allowed_variations": [
+    "expression",
+    "pose",
+    "gesture",
+    "camera_angle",
+    "story_appropriate_costume_variant",
+    "accessories"
+  ],
+  "forbidden_variations": [
+    "unapproved_head_shape_change",
+    "unapproved_face_proportion_change",
+    "unapproved_hair_silhouette_change",
+    "realistic_human_conversion"
+  ],
+  "multi_character_identity": "each character requires a stable character_id and its own approved reference set"
+}

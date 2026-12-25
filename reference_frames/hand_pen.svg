@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- Pulpen / Spidol Biru -->
+  <g transform="translate(30, 20) rotate(-32 100 180)">
+    <!-- Ujung nib pulpen (titik tumpu di kiri bawah sekitar x=12, y=275) -->
+    <polygon points="10,275 24,258 30,266" fill="#2B2D42" stroke="#1A1A24" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Kerucut depan pulpen -->
+    <polygon points="24,258 30,266 56,244 44,232" fill="#D9DCE2" stroke="#2B2D42" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Bodi pulpen biru -->
+    <rect x="44" y="100" width="22" height="145" rx="4" transform="rotate(42 50 238)" fill="#3B6FD8" stroke="#2B2D42" stroke-width="3"/>
+    <!-- Strip klip pulpen -->
+    <rect x="66" y="110" width="7" height="55" rx="3" transform="rotate(42 50 238)" fill="#E2E8F0" stroke="#2B2D42" stroke-width="2"/>
+  </g>
+  <!-- Tangan Kartun Gaya Kacaurus (kulit #E5B084, outline #3B2F2F) -->
+  <g stroke="#3B2F2F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Lengan & pergelangan masuk dari kanan bawah -->
+    <path d="M 165 180 C 205 195, 255 235, 315 280 L 315 320 L 220 320 C 185 285, 150 255, 128 232 Z" fill="#E5B084"/>
+    <!-- Ibu jari memegang pulpen -->
+    <path d="M 122 182 C 102 178, 86 192, 92 206 C 98 218, 124 216, 146 212" fill="#E5B084"/>
+    <!-- Jari telunjuk di atas pulpen -->
+    <path d="M 155 170 C 128 158, 96 164, 90 178 C 86 188, 108 195, 134 192" fill="#E5B084"/>
+    <!-- Jari tengah & manis tertekuk di bawah -->
+    <path d="M 134 216 C 115 218, 106 232, 118 242 C 130 250, 152 246, 165 238" fill="#D49B70"/>
+    <path d="M 148 240 C 132 244, 126 256, 138 264 C 150 270, 170 264, 182 256" fill="#C88D63"/>
+  </g>
+</svg>

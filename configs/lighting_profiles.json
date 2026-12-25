@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "scene_adaptive": true,
+  "requirements": [
+    "consistent_key_direction_per_scene",
+    "contact_shadow_for_grounded_objects",
+    "shadow_direction_consistency",
+    "exposure_continuity_between_adjacent_shots"
+  ],
+  "profiles": {
+    "daylight": {
+      "key": "sun_or_large_soft_source",
+      "fill": "sky_ambient"
+    },
+    "indoor_soft": {
+      "key": "motivated_practical_or_window",
+      "fill": "soft_ambient"
+    },
+    "night_rain": {
+      "key": "motivated_practicals",
+      "fill": "cool_ambient"
+    },
+    "thriller": {
+      "key": "directional_low_key",
+      "fill": "minimal"
+    },
+    "sunset": {
+      "key": "low_angle_warm_key",
+      "fill": "soft"
+    }
+  }
+}

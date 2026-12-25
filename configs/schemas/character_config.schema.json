@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "character config.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "identity_lock",
+    "style",
+    "base_character",
+    "allowed_variations",
+    "forbidden_variations"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

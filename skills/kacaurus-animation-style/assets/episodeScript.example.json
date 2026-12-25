@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "seriesNumber": 1,
+    "episodeTitle": "CONTOH EPISODE BARU",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "watermark": {
+      "text": "",
+      "opacity": 0.1,
+      "position": "top-center"
+    }
+  },
+  "characters": {
+    "raka": {
+      "displayName": "RAKA",
+      "badgeBgColor": "#E5E7EB",
+      "badgeTextColor": "#1F2937",
+      "skinColor": "#E5B084",
+      "hairColor": "#2B2A2F",
+      "outfitColor": "#C4C6CA",
+      "accessory": "none"
+    },
+    "sari": {
+      "displayName": "KAK SARI",
+      "badgeBgColor": "#D946EF",
+      "badgeTextColor": "#FFFFFF",
+      "skinColor": "#E5B084",
+      "hijabColor": "#DFB4C4",
+      "outfitColor": "#8F889E",
+      "accessory": "hijab"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01_dapur_hook",
+      "startFrame": 0,
+      "durationInFrames": 150,
+      "environment": "kitchen_indoor",
+      "lighting": "warm_daylight",
+      "weather": "none",
+      "camera": {
+        "type": "closeup_pan",
+        "fromPosition": [0.2, 1.2, 2.2],
+        "toPosition": [0.0, 1.25, 1.8],
+        "lookAt": [0, 1.15, 0],
+        "fov": 32,
+        "enableDof": true
+      },
+      "actors": [
+        {
+          "characterId": "raka",
+          "position": [0, 0, 0],
+          "rotationY": 0,
+          "pose": "sitting_table",
+          "expression": { "eyes": "half_lid", "eyebrows": "neutral" },
+          "headTurn": { "fromY": -0.1, "toY": 0.15 }
+        }
+      ],
+      "props": ["table_checkered", "money_100k", "note_paper"]
+    },
+    {
+      "id": "scene_02_wa_notification",
+      "startFrame": 150,
+      "durationInFrames": 90,
+      "environment": "ui_phone_lockscreen",
+      "uiData": {
+        "time": "21.45",
+        "sender": "MAMAH",
+        "message": "Keranjang. Lima belas menit.",
+        "app": "whatsapp"
+      }
+    },
+    {
+      "id": "scene_03_halte_hujan",
+      "startFrame": 240,
+      "durationInFrames": 180,
+      "environment": "bus_stop_night",
+      "lighting": "night_rain",
+      "weather": "heavy_rain",
+      "camera": {
+        "type": "wide_static",
+        "fromPosition": [2.5, 1.6, 5.0],
+        "toPosition": [2.3, 1.6, 4.8],
+        "lookAt": [0, 1.0, 0],
+        "fov": 35,
+        "enableDof": false
+      },
+      "actors": [
+        {
+          "characterId": "raka",
+          "position": [-0.5, 0, 0],
+          "rotationY": 0.3,
+          "pose": "sitting_bench_poncho",
+          "expression": { "eyes": "normal", "eyebrows": "sad" }
+        }
+      ]
+    }
+  ],
+  "captions": [
+    { "text": "PELANGGAN", "startFrame": 5, "endFrame": 18, "speaker": null },
+    { "text": "YANG BATAL", "startFrame": 18, "endFrame": 32, "speaker": null },
+    { "text": "TIGA MALEM ITU", "startFrame": 32, "endFrame": 52, "speaker": null },
+    { "text": "TUKANG SATE", "startFrame": 155, "endFrame": 175, "speaker": "raka" },
+    { "text": "KELILING KAN KAK?", "startFrame": 175, "endFrame": 200, "speaker": "raka" }
+  ]
+}

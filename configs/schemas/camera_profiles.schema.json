@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "camera profiles.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "aspect_ratio",
+    "profiles"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

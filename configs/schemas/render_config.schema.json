@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "render config.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "width",
+    "height",
+    "fps",
+    "deterministic",
+    "concurrency",
+    "test_stills_before_full_render"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

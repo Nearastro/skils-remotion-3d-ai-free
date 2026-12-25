@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "texture config.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "enabled",
+    "required",
+    "pipeline",
+    "material_profiles",
+    "determinism"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,30 @@
+{
+  "reference_id": "VID_308",
+  "source": "user_supplied_reference_video",
+  "timestamp_seconds": 308,
+  "filename": "video_ref_308s.png",
+  "category": "scene_composition",
+  "image": "source_video_frames/video_ref_308s.png",
+  "properties": {
+    "visual_style": "stylized 3D toon / low-poly blocky character design",
+    "description": "Interior table scene with two characters; close interaction and composition.",
+    "material_observations": "Mostly matte stylized surfaces; avoid assuming physically measured material properties from compressed video.",
+    "texture_observations": "Surface detail is restrained in the reference; preserve stylized readability and add controlled material-specific micro-detail without changing silhouette.",
+    "lighting_observations": "Soft, bright-to-warm stylized illumination in sampled scenes; lighting varies by shot.",
+    "shadow_observations": "Soft contact and cast shadows are visible in sampled compositions; maintain consistent light direction within each scene.",
+    "color_palette_observations": [
+      "warm tan skin",
+      "dark brown/black hair",
+      "gray clothing with red accent",
+      "yellow clothing accent",
+      "warm beige/brown environment"
+    ],
+    "camera_perspective": "Vertical 9:16 composition; a mix of medium shots, close-ups and wide establishing shots.",
+    "character_identity_constraints": [],
+    "adaptation_rules": [
+      "Treat this as a visual reference, not a requirement to reuse the depicted story, setting, text, logos or watermarks.",
+      "Keep character identity stable; adapt pose, expression, wardrobe variants and environment only when story requires.",
+      "Ignore platform overlays, creator handles, watermarks and embedded captions when deriving original assets."
+    ]
+  }
+}

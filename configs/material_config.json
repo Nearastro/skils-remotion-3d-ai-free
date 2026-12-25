@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "default_model": "stylized_toon",
+  "material_overrides_by_asset": true,
+  "properties": [
+    "base_color",
+    "roughness",
+    "metalness",
+    "opacity",
+    "emissive",
+    "texture_scale",
+    "normal_strength",
+    "outline_width"
+  ],
+  "rules": {
+    "use_material_specific_parameters": true,
+    "avoid_single_plastic_material_for_all_assets": true,
+    "character_materials_remain_stylized": true
+  }
+}

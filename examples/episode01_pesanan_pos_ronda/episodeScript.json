@@ -1,0 +1,2585 @@
+{
+ "meta": {
+  "seriesNumber": 1,
+  "episodeTitle": "PESANAN POS RONDA",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "outputWidth": 1080,
+  "outputHeight": 1920,
+  "totalFrames": 2975,
+  "audioEndFrame": 2753,
+  "watermark": null
+ },
+ "characters": {
+  "raka": {
+   "displayName": "RAKA",
+   "badgeBgColor": "#E5E7EB",
+   "badgeTextColor": "#1F2937"
+  },
+  "sari": {
+   "displayName": "KAK SARI",
+   "badgeBgColor": "#C084FC",
+   "badgeTextColor": "#FFFFFF"
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01_macro_money",
+   "kind": "3d",
+   "env": "kitchen",
+   "rain": false,
+   "camera": {
+    "from": [
+     0.15,
+     1.85,
+     1.25
+    ],
+    "to": [
+     0.1,
+     1.8,
+     1.1
+    ],
+    "lookAt": [
+     0.0,
+     0.78,
+     0.0
+    ],
+    "fov": 34,
+    "roll": -0.12
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "notes",
+     "items": [
+      {
+       "pos": [
+        -0.07,
+        0.79,
+        -0.07
+       ],
+       "rot": 0.1,
+       "text": [
+        "Martabak Telor.",
+        "Pesanan semalam."
+       ],
+       "w": 0.24
+      },
+      {
+       "pos": [
+        0.1,
+        0.8,
+        -0.05
+       ],
+       "rot": -0.08,
+       "text": [
+        "Martabak Telor.",
+        "Pesanan semalam."
+       ],
+       "w": 0.22
+      }
+     ]
+    },
+    {
+     "type": "money",
+     "pos": [
+      -0.04,
+      0.775,
+      0.19
+     ],
+     "n": 4,
+     "spread": 0.9,
+     "bounce": true,
+     "scale": 0.95
+    }
+   ],
+   "dof": true,
+   "startFrame": 0,
+   "durationInFrames": 89
+  },
+  {
+   "id": "s02_raka_reaction",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     2.7,
+     1.5,
+     1.3
+    ],
+    "to": [
+     2.5,
+     1.45,
+     1.1
+    ],
+    "lookAt": [
+     -0.35,
+     1.05,
+     -0.78
+    ],
+    "fov": 34
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0,
+     "eyes": "wide",
+     "brows": "raised",
+     "mouth": "open_small",
+     "headYaw": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159,
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "type": "money",
+     "pos": [
+      -0.05,
+      0.775,
+      -0.2
+     ],
+     "n": 4,
+     "spread": 1.2
+    },
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 89,
+   "durationInFrames": 92
+  },
+  {
+   "id": "s03_ride_dry",
+   "kind": "3d",
+   "env": "night",
+   "rain": false,
+   "scroll": 0.22,
+   "camera": {
+    "from": [
+     2.7,
+     1.3,
+     6.2
+    ],
+    "to": [
+     2.5,
+     1.28,
+     6.0
+    ],
+    "lookAt": [
+     0.1,
+     0.95,
+     1.6
+    ],
+    "fov": 34,
+    "shake": {
+     "amp": 0.004
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rotY": 0,
+     "wheelSpeed": 0.9,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "brows": "neutral",
+       "poncho": false
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 181,
+   "durationInFrames": 60
+  },
+  {
+   "id": "s04_hut_empty",
+   "kind": "3d",
+   "env": "night",
+   "rain": false,
+   "camera": {
+    "from": [
+     2.4,
+     1.5,
+     7.0
+    ],
+    "to": [
+     1.6,
+     1.45,
+     6.2
+    ],
+    "lookAt": [
+     0,
+     1.45,
+     0
+    ],
+    "fov": 40
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    }
+   ],
+   "car": true,
+   "startFrame": 241,
+   "durationInFrames": 83
+  },
+  {
+   "id": "s05_coffee",
+   "kind": "3d",
+   "env": "night",
+   "rain": false,
+   "camera": {
+    "from": [
+     1.0,
+     1.15,
+     0.9
+    ],
+    "to": [
+     1.12,
+     1.0,
+     0.45
+    ],
+    "lookAt": [
+     1.2,
+     0.9,
+     -0.55
+    ],
+    "fov": 30
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    }
+   ],
+   "dof": true,
+   "startFrame": 324,
+   "durationInFrames": 103
+  },
+  {
+   "id": "s06_sari_speak",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     0.0,
+     1.6,
+     -2.55
+    ],
+    "to": [
+     0.05,
+     1.58,
+     -2.45
+    ],
+    "lookAt": [
+     0.35,
+     1.2,
+     0.78
+    ],
+    "fov": 48
+   },
+   "actors": [
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159,
+     "eyes": "normal",
+     "brows": "neutral"
+    },
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0,
+     "eyes": "normal"
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 427,
+   "durationInFrames": 53
+  },
+  {
+   "id": "s07_raka_listen",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     2.6,
+     1.4,
+     0.2
+    ],
+    "to": [
+     2.4,
+     1.4,
+     0.0
+    ],
+    "lookAt": [
+     -0.4,
+     1.05,
+     -0.78
+    ],
+    "fov": 30
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0,
+     "eyes": "half_lid",
+     "brows": "neutral",
+     "headYaw": [
+      0.6,
+      0.7
+     ]
+    },
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 480,
+   "durationInFrames": 121
+  },
+  {
+   "id": "s08_raka_ask",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     0.05,
+     1.6,
+     2.55
+    ],
+    "to": [
+     0.0,
+     1.58,
+     2.45
+    ],
+    "lookAt": [
+     -0.3,
+     1.2,
+     -0.78
+    ],
+    "fov": 48
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0,
+     "eyes": "normal",
+     "brows": "raised"
+    },
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 601,
+   "durationInFrames": 98
+  },
+  {
+   "id": "s09_sari_hmm",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     0.0,
+     1.6,
+     -2.55
+    ],
+    "to": [
+     0.05,
+     1.58,
+     -2.45
+    ],
+    "lookAt": [
+     0.35,
+     1.2,
+     0.78
+    ],
+    "fov": 48
+   },
+   "actors": [
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159,
+     "eyes": "half_lid",
+     "brows": "neutral"
+    },
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 699,
+   "durationInFrames": 80
+  },
+  {
+   "id": "s10_sari_order",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     0.0,
+     1.6,
+     -2.55
+    ],
+    "to": [
+     0.05,
+     1.58,
+     -2.45
+    ],
+    "lookAt": [
+     0.35,
+     1.2,
+     0.78
+    ],
+    "fov": 48
+   },
+   "actors": [
+    {
+     "who": "sari",
+     "pose": "sit_table",
+     "pos": [
+      0.45,
+      0,
+      0.78
+     ],
+     "rotY": 3.14159,
+     "eyes": "normal",
+     "brows": "angry"
+    },
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    }
+   ],
+   "dof": true,
+   "startFrame": 779,
+   "durationInFrames": 93
+  },
+  {
+   "id": "s11_box_closeup",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     -0.51,
+     1.225,
+     1.35
+    ],
+    "to": [
+     -0.135,
+     1.0,
+     0.8250000000000001
+    ],
+    "lookAt": [
+     0.12,
+     0.85,
+     0.0
+    ],
+    "fov": 30
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3
+    },
+    {
+     "type": "money",
+     "pos": [
+      -0.1,
+      0.775,
+      0.1
+     ],
+     "n": 3
+    }
+   ],
+   "dof": true,
+   "startFrame": 872,
+   "durationInFrames": 81
+  },
+  {
+   "id": "s12_wrap_wide",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     2.7,
+     1.5,
+     1.3
+    ],
+    "to": [
+     2.5,
+     1.45,
+     1.1
+    ],
+    "lookAt": [
+     -0.3,
+     1.0,
+     -0.5
+    ],
+    "fov": 34
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_table",
+     "pos": [
+      -0.4,
+      0,
+      -0.78
+     ],
+     "rotY": 0,
+     "eyes": "normal",
+     "brows": "neutral",
+     "headPitch": 0.15
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3,
+     "plastic": [
+      0,
+      1
+     ]
+    }
+   ],
+   "dof": true,
+   "startFrame": 953,
+   "durationInFrames": 64
+  },
+  {
+   "id": "s13_wrap_close",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     -0.36,
+     1.2000000000000002,
+     1.35
+    ],
+    "to": [
+     -0.06,
+     1.02,
+     0.8999999999999999
+    ],
+    "lookAt": [
+     0.12,
+     0.9,
+     0.0
+    ],
+    "fov": 28
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      0.12,
+      0.775,
+      0.0
+     ],
+     "rotY": 0.3,
+     "plastic": [
+      1,
+      2
+     ]
+    }
+   ],
+   "dof": true,
+   "startFrame": 1017,
+   "durationInFrames": 35
+  },
+  {
+   "id": "s14_ride_rain",
+   "kind": "3d",
+   "env": "night",
+   "scroll": 0.3,
+   "rain": true,
+   "camera": {
+    "from": [
+     2.9,
+     1.3,
+     6.0
+    ],
+    "to": [
+     2.3,
+     1.25,
+     5.5
+    ],
+    "lookAt": [
+     0.1,
+     0.95,
+     1.6
+    ],
+    "fov": 34,
+    "shake": {
+     "amp": 0.006
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rotY": 0,
+     "wheelSpeed": 1.0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "half_lid",
+       "brows": "neutral",
+       "poncho": true
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 1052,
+   "durationInFrames": 64
+  },
+  {
+   "id": "s15_poncho_close",
+   "kind": "3d",
+   "env": "night",
+   "scroll": 0.3,
+   "rain": true,
+   "camera": {
+    "from": [
+     1.9,
+     1.25,
+     5.0
+    ],
+    "to": [
+     1.5,
+     1.2,
+     4.5
+    ],
+    "lookAt": [
+     0.12,
+     1.05,
+     1.6
+    ],
+    "fov": 32,
+    "shake": {
+     "amp": 0.006
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rotY": 0,
+     "wheelSpeed": 1.0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "brows": "neutral",
+       "poncho": true,
+       "headYaw": [
+        -0.8,
+        -0.9
+       ]
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "dof": true,
+   "startFrame": 1116,
+   "durationInFrames": 71
+  },
+  {
+   "id": "s16_arrive",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     0.5,
+     1.4,
+     8.5
+    ],
+    "to": [
+     -0.3,
+     1.35,
+     7.8
+    ],
+    "lookAt": [
+     -1.8,
+     0.9,
+     2.0
+    ],
+    "fov": 38
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -5,
+      0,
+      2.6
+     ],
+     "rotY": 0,
+     "move": {
+      "from": [
+       -6.5,
+       0,
+       2.6
+      ],
+      "to": [
+       -1.9,
+       0,
+       2.5
+      ],
+      "speed": 1.0
+     },
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "poncho": true
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 1187,
+   "durationInFrames": 48
+  },
+  {
+   "id": "s17_empty_again",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     0.4,
+     1.42,
+     6.8500000000000005
+    ],
+    "to": [
+     0.14,
+     1.355,
+     6.33
+    ],
+    "lookAt": [
+     0.4,
+     0.9,
+     -0.3
+    ],
+    "fov": 34
+   },
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    },
+    {
+     "type": "scooter",
+     "pos": [
+      -1.9,
+      0,
+      2.5
+     ],
+     "rotY": 0,
+     "lightOn": true,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "half_lid",
+       "brows": "sad",
+       "poncho": true
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 1235,
+   "durationInFrames": 54
+  },
+  {
+   "id": "s18_turn",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.86,
+     1.84,
+     8.379999999999999
+    ],
+    "to": [
+     1.46,
+     1.84,
+     7.26
+    ],
+    "lookAt": [
+     -1.9,
+     1.0,
+     2.5
+    ],
+    "fov": 30
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -1.9,
+      0,
+      2.5
+     ],
+     "rotY": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "look_side",
+       "look": 1,
+       "brows": "neutral",
+       "poncho": true,
+       "headYaw": [
+        -0.5,
+        -1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 1289,
+   "durationInFrames": 58
+  },
+  {
+   "id": "s19_call_ring",
+   "kind": "call",
+   "ui": {
+    "name": "Kak Sari",
+    "clock": "20.50"
+   },
+   "startFrame": 1347,
+   "durationInFrames": 56
+  },
+  {
+   "id": "s20_call_talk",
+   "kind": "call",
+   "ui": {
+    "name": "Kak Sari",
+    "clock": "20.50",
+    "answerAt": 0
+   },
+   "startFrame": 1403,
+   "durationInFrames": 44
+  },
+  {
+   "id": "s21_raka_phone",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.900000000000001,
+     1.89,
+     6.340000000000001
+    ],
+    "to": [
+     2.2599999999999993,
+     1.7299999999999998,
+     5.06
+    ],
+    "lookAt": [
+     -1.9,
+     1.25,
+     2.5
+    ],
+    "fov": 28
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -1.9,
+      0,
+      2.5
+     ],
+     "rotY": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "brows": "raised",
+       "poncho": true,
+       "phone": true,
+       "armLift": 0.5,
+       "headYaw": [
+        -0.8,
+        -0.9
+       ]
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "dof": true,
+   "startFrame": 1447,
+   "durationInFrames": 125
+  },
+  {
+   "id": "s22_face_wide",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     0.48,
+     1.8599999999999999,
+     5.219999999999999
+    ],
+    "to": [
+     -0.7100000000000004,
+     1.7919999999999998,
+     4.2
+    ],
+    "lookAt": [
+     -1.9,
+     1.35,
+     2.5
+    ],
+    "fov": 38
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -1.9,
+      0,
+      2.5
+     ],
+     "rotY": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "wide",
+       "brows": "raised",
+       "poncho": true,
+       "headYaw": [
+        -0.9,
+        -1.0
+       ]
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "dof": true,
+   "startFrame": 1572,
+   "durationInFrames": 90
+  },
+  {
+   "id": "s23_bench_wait",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     3.150000000000001,
+     1.5750000000000002,
+     8.05
+    ],
+    "to": [
+     2.2500000000000004,
+     1.5,
+     7.15
+    ],
+    "lookAt": [
+     -0.9,
+     0.9,
+     -0.2
+    ],
+    "fov": 32
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_bench",
+     "pos": [
+      -0.9,
+      0.14,
+      -0.55
+     ],
+     "rotY": 0.15,
+     "eyes": "half_lid",
+     "brows": "neutral",
+     "poncho": true
+    }
+   ],
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    },
+    {
+     "type": "scooter",
+     "pos": [
+      -2.4,
+      0,
+      2.7
+     ],
+     "rotY": 0,
+     "lightOn": false
+    }
+   ],
+   "startFrame": 1662,
+   "durationInFrames": 86
+  },
+  {
+   "id": "s24_wait_longer",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     -0.29999999999999993,
+     1.45,
+     8.0
+    ],
+    "to": [
+     -0.7000000000000001,
+     1.45,
+     6.8
+    ],
+    "lookAt": [
+     -0.9,
+     0.95,
+     -0.4
+    ],
+    "fov": 28
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_bench",
+     "pos": [
+      -0.9,
+      0.14,
+      -0.55
+     ],
+     "rotY": 0.15,
+     "eyes": "look_side",
+     "look": -1,
+     "brows": "sad",
+     "poncho": true,
+     "phone": true,
+     "armLift": 0.6
+    }
+   ],
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    }
+   ],
+   "startFrame": 1748,
+   "durationInFrames": 57
+  },
+  {
+   "id": "s25_lock",
+   "kind": "lock",
+   "ui": {
+    "time": "21.45",
+    "sender": "MAMAH",
+    "message": "Pintu depan dikunci jam sepuluh. Jangan telat."
+   },
+   "startFrame": 1805,
+   "durationInFrames": 66
+  },
+  {
+   "id": "s26_sad",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     0.8600000000000002,
+     1.7100000000000002,
+     6.920000000000001
+    ],
+    "to": [
+     -0.13,
+     1.6,
+     5.82
+    ],
+    "lookAt": [
+     -0.9,
+     1.05,
+     -0.45
+    ],
+    "fov": 26
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_bench",
+     "pos": [
+      -0.9,
+      0.14,
+      -0.55
+     ],
+     "rotY": 0.15,
+     "eyes": "half_lid",
+     "brows": "sad",
+     "poncho": true,
+     "headPitch": 0.12
+    }
+   ],
+   "props": [],
+   "startFrame": 1871,
+   "durationInFrames": 91
+  },
+  {
+   "id": "s27_raka_talk",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     0.09999999999999998,
+     1.6500000000000001,
+     6.8500000000000005
+    ],
+    "to": [
+     -0.4999999999999999,
+     1.55,
+     6.05
+    ],
+    "lookAt": [
+     -0.9,
+     1.05,
+     -0.45
+    ],
+    "fov": 28
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "sit_bench",
+     "pos": [
+      -0.9,
+      0.14,
+      -0.55
+     ],
+     "rotY": 0.15,
+     "eyes": "normal",
+     "brows": "sad",
+     "poncho": true,
+     "phone": true,
+     "armLift": 0.5
+    }
+   ],
+   "props": [],
+   "dof": true,
+   "startFrame": 1962,
+   "durationInFrames": 93
+  },
+  {
+   "id": "s28_leave_box",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.6,
+     1.8499999999999999,
+     6.95
+    ],
+    "to": [
+     1.7999999999999998,
+     1.6500000000000001,
+     5.95
+    ],
+    "lookAt": [
+     1.0,
+     0.95,
+     -0.55
+    ],
+    "fov": 28
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "stand",
+     "pos": [
+      0.35,
+      0.14,
+      -0.15
+     ],
+     "rotY": 0.9,
+     "eyes": "normal",
+     "brows": "sad",
+     "poncho": true
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ],
+     "rotY": 0.2,
+     "plastic": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "coffee",
+     "pos": [
+      1.45,
+      0.79,
+      -0.5
+     ]
+    }
+   ],
+   "startFrame": 2055,
+   "durationInFrames": 84
+  },
+  {
+   "id": "s29_sari_phone",
+   "kind": "3d",
+   "env": "kitchen",
+   "camera": {
+    "from": [
+     -2.6,
+     1.4,
+     -1.0
+    ],
+    "to": [
+     -2.3,
+     1.35,
+     -0.7
+    ],
+    "lookAt": [
+     0.35,
+     1.1,
+     0.9
+    ],
+    "fov": 32
+   },
+   "actors": [
+    {
+     "who": "sari",
+     "pose": "stand",
+     "pos": [
+      0.35,
+      0,
+      1.3
+     ],
+     "rotY": 3.14159,
+     "eyes": "normal",
+     "brows": "neutral",
+     "phone": true,
+     "armLift": 0.6,
+     "headYaw": [
+      0.6,
+      0.6
+     ]
+    }
+   ],
+   "props": [],
+   "dof": true,
+   "startFrame": 2139,
+   "durationInFrames": 65
+  },
+  {
+   "id": "s30_photo",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     1.2,
+     1.6500000000000001,
+     6.55
+    ],
+    "to": [
+     1.0000000000000002,
+     1.55,
+     5.95
+    ],
+    "lookAt": [
+     1.2,
+     0.95,
+     -0.55
+    ],
+    "fov": 28
+   },
+   "actors": [
+    {
+     "who": "raka",
+     "pose": "stand",
+     "pos": [
+      0.5,
+      0.14,
+      0.15
+     ],
+     "rotY": 0.5,
+     "eyes": "normal",
+     "brows": "neutral",
+     "poncho": true,
+     "phone": true,
+     "armLift": 0.7
+    }
+   ],
+   "props": [
+    {
+     "type": "martabak",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ],
+     "rotY": 0.2,
+     "plastic": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "coffee",
+     "pos": [
+      1.45,
+      0.79,
+      -0.5
+     ]
+    }
+   ],
+   "flashAt": 24,
+   "startFrame": 2204,
+   "durationInFrames": 59
+  },
+  {
+   "id": "s31_umbrella",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     -0.6,
+     1.0,
+     1.5
+    ],
+    "to": [
+     -0.8,
+     0.85,
+     1.05
+    ],
+    "lookAt": [
+     -1.2,
+     0.6,
+     -0.65
+    ],
+    "fov": 28
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "umbrella",
+     "pos": [
+      -1.2,
+      0.57,
+      -0.6
+     ],
+     "rotY": 0.1
+    }
+   ],
+   "startFrame": 2263,
+   "durationInFrames": 84
+  },
+  {
+   "id": "s32_umbrella_wide",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.0,
+     1.5,
+     6.6
+    ],
+    "to": [
+     1.3,
+     1.45,
+     6.0
+    ],
+    "lookAt": [
+     -0.4,
+     0.8,
+     0.0
+    ],
+    "fov": 34
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "umbrella",
+     "pos": [
+      -1.2,
+      0.57,
+      -0.6
+     ],
+     "rotY": 0.1
+    },
+    {
+     "type": "martabak",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ],
+     "rotY": 0.2,
+     "plastic": [
+      2,
+      2
+     ]
+    },
+    {
+     "type": "scooter",
+     "pos": [
+      -2.4,
+      0,
+      2.7
+     ],
+     "rotY": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "poncho": true,
+       "eyes": "normal"
+      }
+     ]
+    }
+   ],
+   "car": true,
+   "startFrame": 2347,
+   "durationInFrames": 41
+  },
+  {
+   "id": "s33_start_engine",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.4,
+     1.7,
+     8.399999999999999
+    ],
+    "to": [
+     1.2000000000000002,
+     1.5499999999999998,
+     6.6
+    ],
+    "lookAt": [
+     -2.1,
+     0.95,
+     2.7
+    ],
+    "fov": 30,
+    "shake": {
+     "amp": 0.004
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -2.1,
+      0,
+      2.7
+     ],
+     "rotY": 0,
+     "wheelSpeed": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "brows": "neutral",
+       "poncho": true
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 2388,
+   "durationInFrames": 52
+  },
+  {
+   "id": "s34_phone_buzz",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     2.06,
+     1.89,
+     6.539999999999999
+    ],
+    "to": [
+     1.7400000000000007,
+     1.7299999999999998,
+     5.26
+    ],
+    "lookAt": [
+     -2.1,
+     1.25,
+     2.7
+    ],
+    "fov": 26,
+    "shake": {
+     "amp": 0.012
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      -2.1,
+      0,
+      2.7
+     ],
+     "rotY": 0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "wide",
+       "brows": "raised",
+       "poncho": true,
+       "phone": true,
+       "armLift": 0.5,
+       "headYaw": [
+        -0.8,
+        -0.9
+       ]
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 2440,
+   "durationInFrames": 43
+  },
+  {
+   "id": "s35_chat",
+   "kind": "chat",
+   "ui": {
+    "name": "Pelanggan",
+    "clock": "21.52",
+    "message": "Terima kasih martabaknya. Payungnya saya pinjam dulu, besok saya antar ke warung."
+   },
+   "startFrame": 2483,
+   "durationInFrames": 125
+  },
+  {
+   "id": "s36_reveal",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "camera": {
+    "from": [
+     1.6,
+     1.4,
+     5.6
+    ],
+    "to": [
+     1.0,
+     1.35,
+     5.0
+    ],
+    "lookAt": [
+     0.0,
+     0.85,
+     -0.4
+    ],
+    "fov": 32
+   },
+   "actors": [],
+   "props": [
+    {
+     "type": "coffee",
+     "pos": [
+      1.2,
+      0.79,
+      -0.55
+     ]
+    }
+   ],
+   "car": true,
+   "startFrame": 2608,
+   "durationInFrames": 69
+  },
+  {
+   "id": "s37_ride_away",
+   "kind": "3d",
+   "env": "night",
+   "rain": true,
+   "scroll": 0.3,
+   "camera": {
+    "from": [
+     3.0,
+     1.4,
+     6.3
+    ],
+    "to": [
+     2.6,
+     1.3,
+     5.9
+    ],
+    "lookAt": [
+     0.1,
+     0.98,
+     1.6
+    ],
+    "fov": 34,
+    "shake": {
+     "amp": 0.006
+    }
+   },
+   "props": [
+    {
+     "type": "scooter",
+     "pos": [
+      0,
+      0,
+      1.6
+     ],
+     "rotY": 0,
+     "wheelSpeed": 1.0,
+     "riders": [
+      {
+       "who": "raka",
+       "pose": "ride",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rotY": 0,
+       "eyes": "normal",
+       "brows": "raised",
+       "poncho": true
+      }
+     ]
+    }
+   ],
+   "actors": [],
+   "startFrame": 2677,
+   "durationInFrames": 298
+  }
+ ],
+ "overlays": [
+  {
+   "type": "note",
+   "startFrame": 2735,
+   "endFrame": 2870
+  },
+  {
+   "type": "end",
+   "startFrame": 2870,
+   "endFrame": 2975,
+   "title": "TAMAT",
+   "subtitle": "SERI 01 · PESANAN POS RONDA",
+   "footer": ""
+  }
+ ],
+ "captions": [
+  {
+   "text": "PELANGGAN YANG BATAL",
+   "startFrame": 0,
+   "endFrame": 22,
+   "speaker": null
+  },
+  {
+   "text": "TIGA MALAM BERTURUT-TURUT",
+   "startFrame": 22,
+   "endFrame": 56,
+   "speaker": null
+  },
+  {
+   "text": "ITU TERNYATA TETAP",
+   "startFrame": 56,
+   "endFrame": 89,
+   "speaker": null
+  },
+  {
+   "text": "BAYAR PENUH BAHKAN",
+   "startFrame": 89,
+   "endFrame": 126,
+   "speaker": null
+  },
+  {
+   "text": "NGASIH TIP DUA",
+   "startFrame": 126,
+   "endFrame": 145,
+   "speaker": null
+  },
+  {
+   "text": "KALI LIPAT",
+   "startFrame": 145,
+   "endFrame": 160,
+   "speaker": null
+  },
+  {
+   "text": "ANEHNYA TIAP GUE",
+   "startFrame": 181,
+   "endFrame": 224,
+   "speaker": null
+  },
+  {
+   "text": "SAMPAI DI POS",
+   "startFrame": 224,
+   "endFrame": 245,
+   "speaker": null
+  },
+  {
+   "text": "RONDA UJUNG GANG",
+   "startFrame": 245,
+   "endFrame": 276,
+   "speaker": null
+  },
+  {
+   "text": "TEMPATNYA SELALU KOSONG",
+   "startFrame": 276,
+   "endFrame": 311,
+   "speaker": null
+  },
+  {
+   "text": "CUMA ADA SEGELAS",
+   "startFrame": 324,
+   "endFrame": 350,
+   "speaker": null
+  },
+  {
+   "text": "KOPI HITAM YANG",
+   "startFrame": 350,
+   "endFrame": 370,
+   "speaker": null
+  },
+  {
+   "text": "MASIH MENGEPUL DI",
+   "startFrame": 370,
+   "endFrame": 393,
+   "speaker": null
+  },
+  {
+   "text": "MEJA",
+   "startFrame": 393,
+   "endFrame": 401,
+   "speaker": null
+  },
+  {
+   "text": "MUNGKIN SATPAM KOMPLEK",
+   "startFrame": 427,
+   "endFrame": 458,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "SEBELAH KA LAGI",
+   "startFrame": 458,
+   "endFrame": 503,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "KELILING JAGA MALAM",
+   "startFrame": 503,
+   "endFrame": 541,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "MAKANYA GAK SEMPAT",
+   "startFrame": 541,
+   "endFrame": 572,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "NUNGGU",
+   "startFrame": 572,
+   "endFrame": 583,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "SATPAM MANA YANG",
+   "startFrame": 601,
+   "endFrame": 624,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "TIAP MALAM PESAN",
+   "startFrame": 624,
+   "endFrame": 652,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "MARTABAK TELOR SPESIAL",
+   "startFrame": 652,
+   "endFrame": 690,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "TAPI GAK PERNAH",
+   "startFrame": 690,
+   "endFrame": 723,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "KETEMU ORANGNYA KAK",
+   "startFrame": 723,
+   "endFrame": 756,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "UDAH GAK USAH",
+   "startFrame": 779,
+   "endFrame": 800,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "MIKIR MACEM-MACEM TUH",
+   "startFrame": 800,
+   "endFrame": 829,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "PESANANNYA UDAH MATENG",
+   "startFrame": 829,
+   "endFrame": 872,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "ANTERIN SANA SEBELUM",
+   "startFrame": 872,
+   "endFrame": 912,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "HUJAN MAKIN DERAS",
+   "startFrame": 912,
+   "endFrame": 937,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "MALAM KEEMPAT MARTABAKNYA",
+   "startFrame": 953,
+   "endFrame": 1002,
+   "speaker": null
+  },
+  {
+   "text": "GUE BUNGKUS PLASTIK",
+   "startFrame": 1002,
+   "endFrame": 1025,
+   "speaker": null
+  },
+  {
+   "text": "DOBEL BIAR GAK",
+   "startFrame": 1025,
+   "endFrame": 1044,
+   "speaker": null
+  },
+  {
+   "text": "KENA AIR",
+   "startFrame": 1044,
+   "endFrame": 1060,
+   "speaker": null
+  },
+  {
+   "text": "GUE LANGSUNG TANCAP",
+   "startFrame": 1078,
+   "endFrame": 1110,
+   "speaker": null
+  },
+  {
+   "text": "GAS PAKAI JAS",
+   "startFrame": 1110,
+   "endFrame": 1138,
+   "speaker": null
+  },
+  {
+   "text": "HUJAN PONCO",
+   "startFrame": 1138,
+   "endFrame": 1159,
+   "speaker": null
+  },
+  {
+   "text": "TAPI PAS SAMPAI",
+   "startFrame": 1187,
+   "endFrame": 1219,
+   "speaker": null
+  },
+  {
+   "text": "DI POS RONDA",
+   "startFrame": 1219,
+   "endFrame": 1235,
+   "speaker": null
+  },
+  {
+   "text": "LAGI-LAGI KOSONG",
+   "startFrame": 1235,
+   "endFrame": 1270,
+   "speaker": null
+  },
+  {
+   "text": "BARU AJA GUE",
+   "startFrame": 1289,
+   "endFrame": 1312,
+   "speaker": null
+  },
+  {
+   "text": "MAU BALIK KANAN",
+   "startFrame": 1312,
+   "endFrame": 1335,
+   "speaker": null
+  },
+  {
+   "text": "HP GUE BUNYI",
+   "startFrame": 1335,
+   "endFrame": 1355,
+   "speaker": null
+  },
+  {
+   "text": "KAK SARI NELPON",
+   "startFrame": 1355,
+   "endFrame": 1390,
+   "speaker": null
+  },
+  {
+   "text": "KA TUNGGU SEBENTAR",
+   "startFrame": 1403,
+   "endFrame": 1429,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "YA BARUSAN DIA",
+   "startFrame": 1429,
+   "endFrame": 1455,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "NGE-CHAT KATANYA LAGI",
+   "startFrame": 1455,
+   "endFrame": 1486,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "NUTUP GERBANG KOMPLEK",
+   "startFrame": 1486,
+   "endFrame": 1512,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "LIMA MENIT LAGI",
+   "startFrame": 1512,
+   "endFrame": 1546,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "NYAMPE",
+   "startFrame": 1546,
+   "endFrame": 1555,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "UNTUK PERTAMA KALINYA",
+   "startFrame": 1572,
+   "endFrame": 1603,
+   "speaker": null
+  },
+  {
+   "text": "DIA GAK LANGSUNG",
+   "startFrame": 1603,
+   "endFrame": 1623,
+   "speaker": null
+  },
+  {
+   "text": "BATALIN PESANAN",
+   "startFrame": 1623,
+   "endFrame": 1646,
+   "speaker": null
+  },
+  {
+   "text": "JADI GUE TUNGGU",
+   "startFrame": 1662,
+   "endFrame": 1686,
+   "speaker": null
+  },
+  {
+   "text": "DI BANGKU POS",
+   "startFrame": 1686,
+   "endFrame": 1702,
+   "speaker": null
+  },
+  {
+   "text": "RONDA SAMBIL NEDUH",
+   "startFrame": 1702,
+   "endFrame": 1726,
+   "speaker": null
+  },
+  {
+   "text": "TAPI JAM SEPULUH",
+   "startFrame": 1748,
+   "endFrame": 1767,
+   "speaker": null
+  },
+  {
+   "text": "KURANG SEPEREMPAT ADA",
+   "startFrame": 1767,
+   "endFrame": 1805,
+   "speaker": null
+  },
+  {
+   "text": "PESAN MASUK DARI",
+   "startFrame": 1805,
+   "endFrame": 1823,
+   "speaker": null
+  },
+  {
+   "text": "MAMAH",
+   "startFrame": 1823,
+   "endFrame": 1831,
+   "speaker": null
+  },
+  {
+   "text": "KATANYA PINTU DEPAN",
+   "startFrame": 1846,
+   "endFrame": 1871,
+   "speaker": null
+  },
+  {
+   "text": "DIKUNCI JAM SEPULUH",
+   "startFrame": 1871,
+   "endFrame": 1897,
+   "speaker": null
+  },
+  {
+   "text": "TEPAT GAK BISA",
+   "startFrame": 1897,
+   "endFrame": 1921,
+   "speaker": null
+  },
+  {
+   "text": "DITAWAR",
+   "startFrame": 1921,
+   "endFrame": 1932,
+   "speaker": null
+  },
+  {
+   "text": "KAK GUE HARUS",
+   "startFrame": 1962,
+   "endFrame": 1995,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "PULANG SEKARANG NIH",
+   "startFrame": 1995,
+   "endFrame": 2014,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "NANTI GAK BISA",
+   "startFrame": 2014,
+   "endFrame": 2043,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "MASUK RUMAH MARTABAKNYA",
+   "startFrame": 2043,
+   "endFrame": 2081,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "GUE TARUH AJA",
+   "startFrame": 2081,
+   "endFrame": 2100,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "DI MEJA POS",
+   "startFrame": 2100,
+   "endFrame": 2112,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "RONDA YA",
+   "startFrame": 2112,
+   "endFrame": 2122,
+   "speaker": "RAKA"
+  },
+  {
+   "text": "YA UDAH TARUH",
+   "startFrame": 2139,
+   "endFrame": 2157,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "AJA DI SITU",
+   "startFrame": 2157,
+   "endFrame": 2175,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "KA JANGAN LUPA",
+   "startFrame": 2175,
+   "endFrame": 2204,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "DIFOTO DULU BUAT",
+   "startFrame": 2204,
+   "endFrame": 2229,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "BUKTI KE DIA",
+   "startFrame": 2229,
+   "endFrame": 2247,
+   "speaker": "KAK SARI"
+  },
+  {
+   "text": "KARENA HUJAN MASIH",
+   "startFrame": 2263,
+   "endFrame": 2287,
+   "speaker": null
+  },
+  {
+   "text": "DERAS PAYUNG LIPAT",
+   "startFrame": 2287,
+   "endFrame": 2316,
+   "speaker": null
+  },
+  {
+   "text": "CADANGAN GUE IKUT",
+   "startFrame": 2316,
+   "endFrame": 2340,
+   "speaker": null
+  },
+  {
+   "text": "GUE TINGGAL DI",
+   "startFrame": 2340,
+   "endFrame": 2358,
+   "speaker": null
+  },
+  {
+   "text": "BANGKU",
+   "startFrame": 2358,
+   "endFrame": 2366,
+   "speaker": null
+  },
+  {
+   "text": "BARU AJA GUE",
+   "startFrame": 2388,
+   "endFrame": 2410,
+   "speaker": null
+  },
+  {
+   "text": "NYALAIN MOTOR HP",
+   "startFrame": 2410,
+   "endFrame": 2433,
+   "speaker": null
+  },
+  {
+   "text": "GUE GETAR LAGI",
+   "startFrame": 2433,
+   "endFrame": 2475,
+   "speaker": null
+  },
+  {
+   "text": "ADA CHAT MASUK",
+   "startFrame": 2475,
+   "endFrame": 2494,
+   "speaker": null
+  },
+  {
+   "text": "DARI PELANGGAN ITU",
+   "startFrame": 2494,
+   "endFrame": 2520,
+   "speaker": null
+  },
+  {
+   "text": "DIA BILANG TERIMA",
+   "startFrame": 2541,
+   "endFrame": 2564,
+   "speaker": null
+  },
+  {
+   "text": "KASIH DAN BESOK",
+   "startFrame": 2564,
+   "endFrame": 2589,
+   "speaker": null
+  },
+  {
+   "text": "SIANG DIA BAKAL",
+   "startFrame": 2589,
+   "endFrame": 2608,
+   "speaker": null
+  },
+  {
+   "text": "DATANG SENDIRI KE",
+   "startFrame": 2608,
+   "endFrame": 2628,
+   "speaker": null
+  },
+  {
+   "text": "WARUNG BUAT BALIKIN",
+   "startFrame": 2628,
+   "endFrame": 2650,
+   "speaker": null
+  },
+  {
+   "text": "PAYUNG",
+   "startFrame": 2650,
+   "endFrame": 2658,
+   "speaker": null
+  },
+  {
+   "text": "AKHIRNYA BESOK GUE",
+   "startFrame": 2677,
+   "endFrame": 2728,
+   "speaker": null
+  },
+  {
+   "text": "BAKAL LIHAT MUKANYA",
+   "startFrame": 2728,
+   "endFrame": 2753,
+   "speaker": null
+  }
+ ],
+ "sfx": [
+  {
+   "name": "paper_rustle",
+   "frame": 2
+  },
+  {
+   "name": "paper_rustle",
+   "frame": 134
+  },
+  {
+   "name": "vehicle_pass",
+   "frame": 194
+  },
+  {
+   "name": "crinkle",
+   "frame": 1010
+  },
+  {
+   "name": "engine",
+   "frame": 1100
+  },
+  {
+   "name": "vehicle_pass",
+   "frame": 1187
+  },
+  {
+   "name": "ringtone",
+   "frame": 1344
+  },
+  {
+   "name": "notif",
+   "frame": 1805
+  },
+  {
+   "name": "shutter",
+   "frame": 2228
+  },
+  {
+   "name": "engine_start",
+   "frame": 2410
+  },
+  {
+   "name": "vibrate",
+   "frame": 2440
+  },
+  {
+   "name": "notif",
+   "frame": 2483
+  },
+  {
+   "name": "engine",
+   "frame": 2677
+  },
+  {
+   "name": "pen",
+   "frame": 2749
+  },
+  {
+   "name": "pen",
+   "frame": 2805
+  },
+  {
+   "name": "tada",
+   "frame": 2876
+  }
+ ]
+}

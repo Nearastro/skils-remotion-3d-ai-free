@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "deterministic": true,
+  "concurrency": 1,
+  "test_stills_before_full_render": true,
+  "verify_audio_duration": true,
+  "verify_frame_integrity": true,
+  "fallback_resolution": {
+    "width": 720,
+    "height": 1280,
+    "requires_user_or_resource_reason": true
+  }
+}

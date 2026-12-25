@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "material config.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "default_model",
+    "properties",
+    "rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
