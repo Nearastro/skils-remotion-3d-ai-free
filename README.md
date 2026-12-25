@@ -31,4 +31,4 @@ Template menyertakan contoh episode lama; sesuaikan komponen dan kontennya untuk
 
 ## Lisensi
 
-Repo ini tidak menyertakan file lisensi. Visibilitas publik tidak dengan sendirinya memberikan izin penggunaan ulang atau redistribusi.
+TIDAK ADA INI GRATIS DI PAKAI SIAPAPUN, ASAL TIDAK DI JUAL!
